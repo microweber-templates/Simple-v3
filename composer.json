@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/simple/public"
+        "preview_url": "https://templates.microweber.com/simple/public",
+        "target-dir": "Simple"
     },
-    "target-dir": "Simple"
+    "license": "MIT"
 }
