@@ -141,7 +141,24 @@
             .social { justify-content: center; margin-right: 0; }
             .copy { width: calc(100% - 24px); margin-left: 0; padding-left: 0; text-align: center; }
         }
-    </style>
+    /* mw-menu-close */
+.site-header:has(#primary-nav.is-open) .nav-toggle { position: relative; }
+.site-header:has(#primary-nav.is-open) .nav-toggle span { visibility: hidden; }
+.site-header:has(#primary-nav.is-open) .nav-toggle::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
+
+</style>
 </head>
 <body class="Simple">
     <header class="site-header">
@@ -212,5 +229,41 @@
             });
         }());
     </script>
+<script>
+/* mw-menu-close */
+(function () {
+    var root = document.querySelector('.site-header');
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.querySelector('#primary-nav');
+    if (!root || !nav) return;
+    function isOpen() { return nav.classList.contains('is-open'); }
+    function closeMenu() {
+        nav.classList.remove('is-open');
+        if (btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', 'Menu');
+        }
+    }
+    root.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+        if (!isOpen()) return;
+        if (root.contains(event.target)) return;
+        closeMenu();
+    });
+    if (btn) {
+        btn.addEventListener('click', function () {
+            var open = isOpen();
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+        });
+    }
+})();
+</script>
+
 </body>
 </html>
