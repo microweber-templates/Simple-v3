@@ -102,11 +102,12 @@
         .social svg { display: block; width: 36px; height: 36px; }
         .copy {
             margin: 18px 0 0;
-            padding-left: 80px;
+            padding-left: 48px;
+            padding-right: 48px;
             font-size: 14px;
             line-height: 20px;
         }
-        @media (min-width: 1025px) {
+        @media (min-width: 1280px) {
             h1 { font-size: 64px; }
             .coach h4 { font-size: 32px; }
             .hero { width: 905px; margin-left: 168px; padding-left: 0; padding-right: 0; }
@@ -115,12 +116,13 @@
             .coach p { width: 1060px; margin-left: 15px; margin-right: 0; }
             .foot-nav { transform: translateX(-11px); }
             .social { margin-right: 41px; }
+            .copy { padding-left: 80px; padding-right: 0; }
         }
         @media (max-width: 1024px) {
-            .site-header { min-height: 88px; padding: 0 44px 0 8px; }
-            .hero { width: calc(100% - 24px); margin-left: 0; padding: 50px 12px 60px; }
-            .coach { padding-left: 0; padding-right: 0; }
-            .coach article { width: calc(100% - 24px); margin: 0; padding-left: 12px; padding-right: 12px; }
+            .site-header { min-height: 88px; padding: 0 16px; }
+            .hero { width: auto; margin-left: auto; margin-right: auto; padding: 50px 24px 60px; }
+            .coach { padding: 0 24px 24px; }
+            .coach article { width: auto; max-width: 1091px; margin: 0 auto; padding-left: 0; padding-right: 0; }
             .nav { display: none; }
             .nav.is-open {
                 display: flex;
@@ -137,9 +139,9 @@
             }
             .nav.is-open a { text-align: center; }
             .nav-toggle { display: flex; }
-            .foot-row { display: flex; flex-direction: column; align-items: center; gap: 12px; width: calc(100% - 24px); margin: 0; padding: 0; }
+            .foot-row { display: flex; flex-direction: column; align-items: center; gap: 12px; width: auto; margin: 0 auto; padding: 0 24px; }
             .social { justify-content: center; margin-right: 0; }
-            .copy { width: calc(100% - 24px); margin-left: 0; padding-left: 0; text-align: center; }
+            .copy { width: auto; margin: 18px auto 0; padding-left: 24px; padding-right: 24px; text-align: center; }
         }
     /* mw-menu-close */
 .site-header:has(#primary-nav.is-open) .nav-toggle { position: relative; }
