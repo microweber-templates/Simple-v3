@@ -168,7 +168,7 @@
         <nav class="nav" id="primary-nav" aria-label="Primary">
             <a href="#top">Home</a>
             <a href="#coaching">Coaching</a>
-            <a href="#coaching">What people says</a>
+            <a href="#coaching">What people say</a>
             <a href="#contact">Contact Me</a>
         </nav>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
@@ -177,23 +177,23 @@
     </header>
     <main id="top">
         <section class="hero">
-            <img class="portrait" src="{{ template_asset('img/jana.jpg') }}" alt="">
+            <img class="portrait" src="{{ template_asset('img/jana.jpg') }}" alt="Jana Dark">
             <h1><b>Hi, I am Jana</b></h1>
-            <p class="role">A professional Psychology and Psychotherapist</p>
+            <p class="role">A professional Psychologist and Psychotherapist</p>
             <img class="signature" src="{{ template_asset('img/signature.png') }}" alt="Jana Dark">
         </section>
         <section class="coach" id="coaching">
             <article>
                 <h4>How can I help you?</h4>
-                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+                <p>Whether you're facing anxiety, stress, grief or simply a season of change, therapy offers a calm, confidential space to understand what you're feeling. Together we'll explore what's holding you back and build practical ways to move forward at a pace that feels right for you.</p>
             </article>
             <article>
                 <h4>Who do I see?</h4>
-                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+                <p>I work with adults and young people from all walks of life, including individuals and couples. No concern is too small. If something is weighing on you, it's worth talking about, and you don't need a diagnosis or a crisis to reach out.</p>
             </article>
             <article>
                 <h4>How does this work?</h4>
-                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+                <p>We start with a short conversation to see how I can help and whether we're a good fit. Sessions run for fifty minutes, in person or online, and together we agree on a plan that suits your goals, your schedule and your budget.</p>
             </article>
             <article id="contact">
                 <h4>How do I make an appointment?</h4>
@@ -208,7 +208,7 @@
             <nav class="foot-nav" aria-label="Footer">
                 <a href="#top">Home</a>
                 <a href="#coaching">Coaching</a>
-                <a href="#coaching">What people says</a>
+                <a href="#coaching">What people say</a>
                 <a href="#contact">Contact us</a>
             </nav>
             <div class="social">
